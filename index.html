@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ТАМЫР — ұлттық мұра журналы</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="#"><i>❖</i><span><b>ТАМЫР</b><small>Өткеннің өнегесі. Бүгіннің танымы</small></span></a>
+  <div class="acts">
+    <button id="sbtn" aria-label="Іздеу">⌕</button>
+    <a href="#fav" aria-label="Таңдаулылар">★</a>
+    <button id="add" class="gold">Мақала қосу</button>
+    <button id="burger" aria-label="Мәзір">☰</button>
+  </div>
+  <nav id="nav"></nav>
+  <input id="search" type="search" placeholder="Мақала іздеу…" hidden>
+</header>
+<main id="app"></main>
+<footer>
+  <div class="orn"></div>
+  <p class="sign">«Ұлт мұрасын ұлықтаған — Арай»</p>
+  <p>«ТАМЫР» — авторлық мәдени-танымдық медиа-жоба</p>
+  <p>© 2026 «ТАМЫР». Барлық құқықтар қорғалған.</p>
+</footer>
+<dialog id="dlg">
+  <form id="form">
+    <h2 id="ftitle">Жаңа мақала</h2>
+    <label>Тақырыбы<input name="t" required maxlength="120"></label>
+    <label>Қысқаша сипаттамасы<input name="d" required maxlength="220"></label>
+    <label>Толық мәтіні<textarea name="x" rows="8" required></textarea></label>
+    <label>Бөлімі<select name="c"></select></label>
+    <label>Автордың аты<input name="a" required></label>
+    <label>Мұқаба суреті<input name="img" type="file" accept="image/*"></label>
+    <div class="row"><button class="gold">Жариялау</button><button type="button" id="cancel">Бас тарту</button></div>
+  </form>
+</dialog>
+<script src="script.js"></script>
+</body>
+</html>
